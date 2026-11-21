@@ -1,0 +1,7 @@
+displayName: "Mod 制作助手"
+author: "166"
+name: "1662666test"
+main: "newtest.NewTes"
+description: "帮助制作 Mindustry 基础模组的游戏内工具：新建 Mod、编辑、调试武器。Modding help basically 帮助制作基础模组"
+version: "2.2.2"
+minGameVersion: "160.5"
